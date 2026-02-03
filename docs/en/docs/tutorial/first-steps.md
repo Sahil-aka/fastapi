@@ -1,6 +1,6 @@
 # First Steps { #first-steps }
 
-The simplest FastAPI file could look like this:
+The simplest FastAPI application could look like this:
 
 {* ../../docs_src/first_steps/tutorial001_py39.py *}
 
@@ -54,7 +54,7 @@ In the output, there's a line with something like:
 INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
 ```
 
-That line shows the URL where your app is being served, in your local machine.
+That line shows the URL where your app is being served on your local machine.
 
 ### Check it { #check-it }
 
